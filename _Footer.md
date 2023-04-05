@@ -9,5 +9,5 @@ Copyright ©  2023-24 BlaizingInfernoDragon123
 
 ```
 
-All Rights Reserved  
+                             All Rights Reserved  
 ```
