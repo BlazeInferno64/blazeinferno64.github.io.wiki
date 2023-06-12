@@ -1,8 +1,9 @@
-<a href="https://github.com/blaizinginfernodragon123">
+<a href="https://github.com/blazeinferno64">
 
 ```
 
-Copyright ©  2023-24 BlaizingInfernoDragon123 
+Copyright ©  2023-24
+Blazeinferno64 
 ```
 
 </a>
