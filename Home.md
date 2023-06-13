@@ -1,4 +1,4 @@
-Welcome to the blaizinginfernodragon123.github.io-an-A.I-project wiki!
+Welcome to the blazeinferno64.github.io wiki!
 
 `
 Here I'm going to give you all a brief walk-through of my website 
